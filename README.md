@@ -1,3 +1,5 @@
+> This repository is no longer maintained. We now use the inference monorepo: [tinfoilsh/inference](https://github.com/tinfoilsh/inference).
+
 # confidential-deepseek-v4-1-flash
 
 vLLM 0.31.0 image for DeepSeek-V4.1-Flash-1017 on 4x NVIDIA B200 or B300, 1M-token context,
